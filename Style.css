@@ -1,0 +1,86 @@
+.first{
+    background-color: rgb(255, 0, 0);
+
+}
+.impac{
+    color: rgb(0, 0, 0);
+   
+    border-style:dotted;
+    border-width: 3px
+    border-colour black;
+}
+
+.color1
+{
+    Color: red;
+}
+.color2
+{
+    color: orange;
+}
+.color3
+{
+    color: yellow
+}
+
+.color4
+{
+    color: rgb(22, 212, 22)
+}
+
+.color5
+{
+    color: blue
+}
+
+.color6
+{
+    color: indigo;
+}
+
+.color7
+{
+    color: violet
+}
+
+.R{
+    color: rgb(170, 59, 133);
+}
+
+.A{
+    color: rgb(88, 4, 145);
+}
+
+.I{
+   color: rgb(48, 0, 221);
+}
+
+.N{
+    color: rgb(234, 238, 0);
+}
+
+.B{
+    color: rgb(15, 182, 0);
+}
+
+.O{
+    color: rgb(212, 113, 0);
+}
+
+.W{
+    color: rgb(236, 0, 0);
+}
+s
+#MyList{
+    background-color: darkgray;
+    border-style: solid;
+    border-width: 3px;
+    border-color: black;
+   
+   
+    color:black;
+    width: 600px;
+    margin: auto;
+    padding: 15px;
+
+}

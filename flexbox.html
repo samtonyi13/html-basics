@@ -1,0 +1,117 @@
+<html>
+
+<head>
+<title>Flexbox</title>
+
+<style>
+
+body{
+    font-family: Arial;
+    margin:0;
+    background:#f4f4f4;
+    text-align:center;
+}
+
+/* Menu */
+
+.menu{
+    display:flex;
+    justify-content:center;
+    background:#333;
+    padding:15px;
+}
+
+.menu a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+}
+
+.menu a:hover{
+    color:#4CAF50;
+}
+
+
+/* Photo Gallery */
+
+.gallery{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:30px;
+}
+
+.gallery img{
+    width:250px;
+    border-radius:10px;
+    transition:transform 0.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.1);
+}
+
+
+/* Answer Section */
+
+.answers{
+    max-width:800px;
+    margin:auto;
+    padding:20px;
+    text-align:left;
+}
+
+</style>
+</head>
+
+
+<body>
+
+<h1>Flexbox</h1>
+
+
+<div class="menu">
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Gallery</a>
+<a href="#">Contact</a>
+</div>
+
+
+<h2>Photo Gallery</h2>
+
+<div class="gallery">
+<img src="https://picsum.photos/300/200?1">
+<img src="https://picsum.photos/300/200?2">
+<img src="https://picsum.photos/300/200?3">
+<img src="https://picsum.photos/300/200?4">
+<img src="https://picsum.photos/300/200?5">
+<img src="https://picsum.photos/300/200?6">
+</div>
+
+
+<div class="answers">
+
+<h2>Questions</h2>
+
+<p><b>What happens when you shrink the browser?</b><br>
+When the browser gets smaller, the images move onto new rows instead of going off the screen. The menu also stays centered. This happens because flexbox adjusts the layout automatically.</p>
+
+<p><b>Why does this happen?</b><br>
+This happens because the gallery uses flexbox with flex-wrap. When there is not enough space in one row, the images wrap onto the next row.</p>
+
+<p><b>Why don't you have to change the display on the images?</b><br>
+The images are inside a flex container, so they automatically become flex items and adjust their position without needing block or inline styles.</p>
+
+<p><b>What display value are you using instead?</b><br>
+The display value used is <b>display: flex;</b>.</p>
+
+<p><b>How is using flexbox different than floats, positioning, and display block/inline?</b><br>
+Flexbox is easier for layout because it automatically aligns and spaces elements. Floats and positioning require more manual adjustments and can break layouts more easily.</p>
+
+</div>
+
+</body>
+</html>
